@@ -54,3 +54,5 @@ streamlit run app.py
 
 ## Future work
 Leaf disease detection from photos (CNN), more languages, PDF in regional languages.
+
+---END---
